@@ -1,6 +1,22 @@
 # Changelog
 
 
+## v0.1.7
+
+[compare changes](https://github.com/laioutr/app-vercel-speed-insights/compare/v0.1.6...v0.1.7)
+
+### 🩹 Fixes
+
+- **deps:** Declare @laioutr-core/kit as a peer dependency ([#3](https://github.com/laioutr/app-vercel-speed-insights/pull/3))
+
+### 🏡 Chore
+
+- **playground:** Drop @pinia/nuxt from the playground modules ([#1](https://github.com/laioutr/app-vercel-speed-insights/pull/1))
+
+### ❤️ Contributors
+
+- Sebastian Langer <sebastian.langer@laioutr.com>
+
 ## v0.1.6
 
 [compare changes](https://github.com/laioutr/app-vercel-speed-insights/compare/v0.1.5...v0.1.6)
