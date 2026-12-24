@@ -18,6 +18,9 @@ importers:
       '@laioutr-core/frontend-core':
         specifier: ^0.100.1
         version: 0.100.1(621b28c5751b5f88fd85cca3bec5f7c5)
+      '@laioutr-core/kit':
+        specifier: ^0.100.1
+        version: 0.100.1(magicast@0.3.5)
       '@laioutr/logger':
         specifier: ^0.5.1
         version: 0.5.1(magicast@0.3.5)
@@ -6881,7 +6884,7 @@ snapshots:
       defu: 6.1.4
       h3: 1.15.4
       image-meta: 0.2.2
-      knitwork: 1.2.0
+      knitwork: 1.3.0
       ohash: 2.0.11
       pathe: 2.0.3
       std-env: 3.10.0
@@ -7148,7 +7151,7 @@ snapshots:
       esbuild: 0.25.11
       estree-walker: 3.0.3
       h3: 1.15.4
-      knitwork: 1.2.0
+      knitwork: 1.3.0
       magic-string: 0.30.21
       mlly: 1.8.0
       oxc-parser: 0.70.0
